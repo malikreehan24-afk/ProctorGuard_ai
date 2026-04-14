@@ -1,0 +1,13 @@
+{
+  "name": "ProctorGuard AI",
+  "description": "A professional online exam monitoring system with real-time face detection, multi-face alerts, and audio monitoring.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "Face Detection",
+    "Audio Monitoring",
+    "Real-time Alerts"
+  ]
+}
